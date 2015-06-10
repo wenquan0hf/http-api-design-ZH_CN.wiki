@@ -1,1 +1,1 @@
-[[ http://www.sheawong.com/wp-content/uploads/2013/08/keephatin.gif | height = 100px ]]
+[[ http://ww3.sinaimg.cn/mw690/7cc829d3gw1eeazq7dxp5g20b406e7wh.gif | height = 100px ]]
